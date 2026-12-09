@@ -1,0 +1,4 @@
+# Copier ce fichier en db.properties puis adapter les valeurs
+db.url=jdbc:mysql://localhost:3306/boutique?characterEncoding=UTF-8
+db.utilisateur=boutique
+db.motDePasse=CHANGER_MOI

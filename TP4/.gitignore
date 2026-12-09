@@ -1,0 +1,6 @@
+target/
+.classpath
+.project
+.settings/
+# TP 4 : identifiants de la base, jamais dans Git (voir db.properties.exemple)
+src/main/resources/db.properties

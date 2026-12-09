@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context>
+  <!--
+    BONUS : pool de connexions Tomcat.
+    Pour l'activer :
+      1. copier mysql-connector-j-9.1.0.jar dans le dossier lib/ de Tomcat
+         (le pool est créé par Tomcat, il doit voir le pilote) ;
+      2. décommenter la Resource ci-dessous ;
+      3. redémarrer Tomcat.
+    FabriqueConnexion détecte automatiquement "jdbc/boutique" : aucune autre classe ne change.
+
+  <Resource name="jdbc/boutique"
+            auth="Container"
+            type="javax.sql.DataSource"
+            driverClassName="com.mysql.cj.jdbc.Driver"
+            url="jdbc:mysql://localhost:3306/boutique?characterEncoding=UTF-8"
+            username="boutique"
+            password="boutique"
+            maxTotal="20"
+            maxIdle="5"
+            maxWaitMillis="10000"
+            validationQuery="SELECT 1"/>
+  -->
+</Context>

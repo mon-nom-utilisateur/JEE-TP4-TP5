@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TP 5 : DataSource gérée par TomEE (remplace FabriqueConnexion + db.properties).
+  - Le pilote doit être dans C:\apache-tomee-10\lib (mysql-connector-j-9.1.0.jar).
+  - JtaManaged = true : les connexions participent aux transactions du conteneur EJB.
+  Les DAO la reçoivent avec @Resource(name = "jdbc/boutique").
+-->
+<resources>
+  <Resource id="jdbc/boutique" type="javax.sql.DataSource">
+    JdbcDriver = com.mysql.cj.jdbc.Driver
+    JdbcUrl = jdbc:mysql://localhost:3306/boutique?characterEncoding=UTF-8
+    UserName = boutique
+    Password = boutique
+    JtaManaged = true
+  </Resource>
+</resources>
